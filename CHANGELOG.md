@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 - 2026-11-30
+
+- feat: add sticker audio reaction for `sendReact()`.
+- fix: update `parseMentions()` to support `@s.whatsapp.net`, `@lid` and `@g.us` JID formats.
+
 ## 0.2.2 - 2026-11-28
 
 - perf: optimize sticker image and video conversion.
