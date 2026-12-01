@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 - 2026-12-1
+
+- fix: rename `hasBotIndicator()` to `detectBot()` and return detailed bot detection data instead of a boolean.
+- revert: update `parseMentions()` to support `@s.whatsapp.net`, `@lid` and `@g.us` JID formats.
+
 ## 0.3.0 - 2026-11-30
 
 - feat: add sticker audio reaction for `sendReact()`.

@@ -324,7 +324,10 @@ client.sendReact(jid, '🫪', m.key, { groupStatus: true })
 client.sendReact(jid, /* Buffer | string | Readable */, m.key, {
   // Same payload as sendSticker()
   name: '@itsliaaa/starforge',
-  publisher: 'Stellar'
+  publisher: 'Stellar',
+
+  // Add audio for sticker reaction (Available on zapo-js v1.12.1+)
+  audio: /* Buffer | string | Readable */
 })
 ```
 
