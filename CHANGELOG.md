@@ -1,6 +1,11 @@
 # Changelog
 
-## 0.3.1 - 2026-12-1
+## 0.3.2 - 2026-12-03
+
+- feat: add `getAudioDecibel()` function.
+- refactor: improved the logical flow of `detectBot()`.
+
+## 0.3.1 - 2026-12-01
 
 - fix: rename `hasBotIndicator()` to `detectBot()` and return detailed bot detection data instead of a boolean.
 - revert: update `parseMentions()` to support `@s.whatsapp.net`, `@lid` and `@g.us` JID formats.
