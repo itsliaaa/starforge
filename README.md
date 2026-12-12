@@ -1130,7 +1130,7 @@ client.sendText(jid, '👋🏻 Hello ||world!||', null, null, {
 
 #### `resolveUserJid(jid: string)`
 
-#### `updateMemberLabel(jid: string, label: string)`
+#### `updateMemberLabel(jid: string, label: string, showAdminBadge: boolean)`
 
 #### `setChatEphemeral(jid: string, durationSecs: number)`
 

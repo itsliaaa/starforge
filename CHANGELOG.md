@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.3 - 2026-12-10
+
+- chore: add `showAdminBadge` as the third parameter of `updateMemberLabel()`.
+- chore: update `resolveUserJid()` to return `username` only when available.
+- refactor: improved the logical flow of `detectBot()`.
+
 ## 0.3.2 - 2026-12-03
 
 - feat: add `getAudioDecibel()` function.
